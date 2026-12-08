@@ -1,0 +1,7 @@
+{
+  "channel": "backlog",
+  "version": "bl-2.0.0",
+  "title": "队首卡住时先被接收的后继结果 1",
+  "fixture": "backlog-next-1.json",
+  "build": { "durationMs": 500, "artifact": "artifacts/backlog/bl-2.0.0" }
+}

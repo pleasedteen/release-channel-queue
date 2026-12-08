@@ -1,0 +1,11 @@
+{
+  "channel": "web",
+  "version": "1.4.0",
+  "title": "官网首页",
+  "fixture": "web-home.json",
+  "build": {
+    "durationMs": 1200,
+    "artifact": "dist/web/home-1.4.0",
+    "logs": ["vite build", "压缩资源", "生成首页产物"]
+  }
+}

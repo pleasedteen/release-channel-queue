@@ -1,0 +1,13 @@
+{
+  "port": 18720,
+  "host": "127.0.0.1",
+  "dataDir": ".data/queue",
+  "targetUrl": "http://127.0.0.1:18721",
+  "leaseTtlMs": 12000,
+  "activationTickMs": 300,
+  "defaultMaxUnconfirmed": 8,
+  "quotas": {
+    "web": 10,
+    "api": 6
+  }
+}

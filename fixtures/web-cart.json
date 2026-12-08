@@ -1,0 +1,10 @@
+{
+  "channel": "web",
+  "version": "1.4.1",
+  "title": "购物车页面",
+  "fixture": "web-cart.json",
+  "build": {
+    "durationMs": 900,
+    "artifact": "dist/web/cart-1.4.1"
+  }
+}

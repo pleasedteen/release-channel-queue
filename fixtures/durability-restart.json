@@ -1,0 +1,7 @@
+{
+  "channel": "durability",
+  "version": "dur-1.0.0",
+  "title": "结果已接收但激活尚未确认时，队列重启后的持久化续发验证",
+  "fixture": "durability-restart.json",
+  "build": { "durationMs": 400, "artifact": "artifacts/durability/dur-1.0.0" }
+}

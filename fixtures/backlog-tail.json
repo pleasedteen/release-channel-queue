@@ -1,0 +1,7 @@
+{
+  "channel": "backlog",
+  "version": "bl-4.0.0",
+  "title": "额度暂停期间提交的新作业；积压消化后才被领取",
+  "fixture": "backlog-tail.json",
+  "build": { "durationMs": 500, "artifact": "artifacts/backlog/bl-4.0.0" }
+}

@@ -1,0 +1,7 @@
+{
+  "channel": "receipt",
+  "version": "rcpt-1.0.0",
+  "title": "激活回执丢失场景作业 1（目标首次激活后自杀）",
+  "fixture": "receipt-1.json",
+  "build": { "durationMs": 700, "artifact": "artifacts/receipt/rcpt-1.0.0" }
+}

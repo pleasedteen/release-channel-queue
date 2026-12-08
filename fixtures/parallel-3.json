@@ -1,0 +1,7 @@
+{
+  "channel": "parallel",
+  "version": "par-3.0.0",
+  "title": "并行构建作业 3",
+  "fixture": "parallel-3.json",
+  "build": { "durationMs": 1400, "artifact": "artifacts/parallel/par-3.0.0" }
+}

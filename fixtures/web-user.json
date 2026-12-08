@@ -1,0 +1,10 @@
+{
+  "channel": "web",
+  "version": "1.5.0",
+  "title": "用户中心",
+  "fixture": "web-user.json",
+  "build": {
+    "durationMs": 1100,
+    "artifact": "dist/web/user-1.5.0"
+  }
+}

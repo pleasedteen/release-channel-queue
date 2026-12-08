@@ -1,0 +1,7 @@
+{
+  "channel": "lease",
+  "version": "lease-stuck-1.0.0",
+  "title": "租约换手-进程卡死场景（首个领取者会按 WORKER_FAULT=freeze-first 冻结）",
+  "fixture": "lease-stuck.json",
+  "build": { "durationMs": 800, "artifact": "artifacts/lease/lease-stuck-1.0.0" }
+}

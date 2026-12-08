@@ -1,0 +1,7 @@
+{
+  "channel": "receipt",
+  "version": "rcpt-2.0.0",
+  "title": "队列重启后继续发布的验证作业 2",
+  "fixture": "receipt-2.json",
+  "build": { "durationMs": 500, "artifact": "artifacts/receipt/rcpt-2.0.0" }
+}

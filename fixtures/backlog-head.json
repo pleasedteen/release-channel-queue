@@ -1,0 +1,7 @@
+{
+  "channel": "backlog",
+  "version": "bl-1.0.0",
+  "title": "积压渠道队首作业（提交最早；首个领取者冻结，租约到期后由好工作者接手交付）",
+  "fixture": "backlog-head.json",
+  "build": { "durationMs": 600, "artifact": "artifacts/backlog/bl-1.0.0" }
+}

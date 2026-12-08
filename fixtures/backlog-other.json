@@ -1,0 +1,7 @@
+{
+  "channel": "other",
+  "version": "other-1.0.0",
+  "title": "其他渠道：backlog 额度暂停期间仍照常推进",
+  "fixture": "backlog-other.json",
+  "build": { "durationMs": 400, "artifact": "artifacts/other/other-1.0.0" }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "local-release-middleware",
+  "version": "1.0.0",
+  "private": true,
+  "description": "本地发布中间件：队列服务 + 独立发布目标 + 多进程工作者；租约换手、幂等激活回执恢复、渠道积压背压",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "demo": "npm run build && node dist/scripts/demo.js",
+    "start:target": "node dist/target/main.js",
+    "start:queue": "node dist/queue/main.js",
+    "start:worker": "node dist/worker/main.js",
+    "cli": "node dist/client/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "5.6.3"
+  }
+}
